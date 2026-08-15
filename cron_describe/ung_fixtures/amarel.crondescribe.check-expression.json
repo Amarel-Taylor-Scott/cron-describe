@@ -1,0 +1,26 @@
+[
+  {
+    "expect": {
+      "verdict": {
+        "error": "value out of range [0,59] in '61'",
+        "valid": false
+      }
+    },
+    "inputs": {
+      "expr": "61 * * * *"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "verdict": {
+        "error": "",
+        "valid": true
+      }
+    },
+    "inputs": {
+      "expr": "30 9 * * 1-5"
+    },
+    "parameters": {}
+  }
+]

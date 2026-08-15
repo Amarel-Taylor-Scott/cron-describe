@@ -1,0 +1,35 @@
+[
+  {
+    "expect": {
+      "report": {
+        "description": "At 09:30, Monday through Friday."
+      }
+    },
+    "inputs": {
+      "expr": "30 9 * * 1-5"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "description": "At 00:00, on day-of-month 1, in January."
+      }
+    },
+    "inputs": {
+      "expr": "0 0 1 1 *"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "description": "Every 15 minutes."
+      }
+    },
+    "inputs": {
+      "expr": "*/15 * * * *"
+    },
+    "parameters": {}
+  }
+]

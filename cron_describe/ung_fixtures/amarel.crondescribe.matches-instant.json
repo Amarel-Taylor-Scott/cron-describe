@@ -1,0 +1,41 @@
+[
+  {
+    "expect": {
+      "verdict": {
+        "matches": true
+      }
+    },
+    "inputs": {
+      "expr": "30 9 * * 1-5"
+    },
+    "parameters": {
+      "at": "2026-06-22T09:30:00"
+    }
+  },
+  {
+    "expect": {
+      "verdict": {
+        "matches": false
+      }
+    },
+    "inputs": {
+      "expr": "30 9 * * 1-5"
+    },
+    "parameters": {
+      "at": "2026-06-21T09:30:00"
+    }
+  },
+  {
+    "expect": {
+      "verdict": {
+        "matches": true
+      }
+    },
+    "inputs": {
+      "expr": "0 0 1 * 1"
+    },
+    "parameters": {
+      "at": "2026-06-22T00:00:00"
+    }
+  }
+]
