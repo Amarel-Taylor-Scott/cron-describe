@@ -1,0 +1,27 @@
+# cron-describe
+
+> Explain a cron expression in plain English and list its next run times. Pure stdlib, deterministic. Turn a cron expression into plain English, and see exactly when it will next run. Pure standard library, no dependencies.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md#why): Sanity-check a crontab line before you commit it; Document schedules in human terms in a README or runbook; Validate cron in CI, cron-describe check "..." exits non-zero on a bad
+- [Install](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md#install): (Or copy the cron_describe/ package, no dependencies.)
+- [CLI](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md#cli): next uses the current time by default; pass --after for a fixed reference (handy for tests and docs).
+- [What it supports](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md#what-it-supports): Standard 5-field cron (minute hour day-of-month month day-of-week):
+- [Library](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/README.md#library): next_runs takes an explicit reference time, so it's fully deterministic, no hidden dependence on the wall clock.
+
+## Parts
+
+- [cron_describe/__init__.py](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/cron_describe/__init__.py): cron-describe, describe cron expressions and compute next run times (pure stdlib). File cron_describe/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/cron_describe/cli.py): cron-describe CLI, explain a cron expression and list its next runs. File cron_describe/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/cron_describe/core.py): Parse standard 5-field cron expressions: describe them and compute next runs. File cron_describe/core.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/cron_describe/ung_nodes.py): UNG node adapters for cron-describe, JSON-in/JSON-out cron description and scheduling. File cron_describe/ung_nodes.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/cron-describe/blob/main/graph/connections.jsonl): what belongs to what

@@ -1,0 +1,11 @@
+{"from": "github:Amarel-Taylor-Scott/cron-describe/README.md#cli", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/README.md#install", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/README.md#library", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/README.md#what-it-supports", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/README.md#why", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/cron_describe", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/cron_describe/__init__.py", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/cron_describe/cli.py", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/cron_describe/core.py", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/cron_describe/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cron-describe/tests", "to": "github:Amarel-Taylor-Scott/cron-describe", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
